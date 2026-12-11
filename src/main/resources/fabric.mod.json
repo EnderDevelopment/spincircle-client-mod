@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "derpmod",
+  "version": "1.0.0",
+  "name": "Derp Spin",
+  "description": "Client-side visual spinning effect (derp) controlled from an in-game settings menu. Only visible to you.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.enderdev.derpmod.DerpClient"],
+    "client": ["com.enderdev.derpmod.DerpClient"]
+  },
+  "mixins": [
+    "derpmod.mixins.json"
+  ]
+}
